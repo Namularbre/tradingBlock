@@ -6,6 +6,7 @@ import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import org.namu.tradingblock.blockentity.TradingBlockEntity;
+import org.namu.tradingblock.registeries.ModMenus;
 
 public class TradingBlockMenu extends AbstractContainerMenu {
     private final TradingBlockEntity blockEntity;
