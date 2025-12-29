@@ -9,7 +9,7 @@ import net.minecraftforge.fml.event.config.ModConfigEvent;
  * Configuration Forge du mod.
  * Les options seront ajoutées ultérieurement.
  */
-@Mod.EventBusSubscriber(modid = Tradingblock.MODID, bus = Mod.EventBusSubscriber.Bus.MOD)
+@Mod.EventBusSubscriber(modid = TradingBlockMod.MODID, bus = Mod.EventBusSubscriber.Bus.MOD)
 public final class Config {
 
     private Config() {}

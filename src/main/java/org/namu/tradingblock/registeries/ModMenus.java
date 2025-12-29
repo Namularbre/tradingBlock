@@ -9,13 +9,13 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
-import org.namu.tradingblock.Tradingblock;
+import org.namu.tradingblock.TradingBlockMod;
 import org.namu.tradingblock.blockentity.TradingBlockEntity;
 import org.namu.tradingblock.menu.TradingBlockMenu;
 
 public class ModMenus {
     public static final DeferredRegister<MenuType<?>> MENUS =
-            DeferredRegister.create(ForgeRegistries.MENU_TYPES, Tradingblock.MODID);
+            DeferredRegister.create(ForgeRegistries.MENU_TYPES, TradingBlockMod.MODID);
 
     public static final RegistryObject<MenuType<TradingBlockMenu>> TRADING_BLOCK_MENU =
             MENUS.register("example_menu",

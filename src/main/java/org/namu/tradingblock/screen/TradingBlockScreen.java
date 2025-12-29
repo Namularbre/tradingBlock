@@ -5,12 +5,12 @@ import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.player.Inventory;
-import org.namu.tradingblock.Tradingblock;
+import org.namu.tradingblock.TradingBlockMod;
 import org.namu.tradingblock.menu.TradingBlockMenu;
 
 public class TradingBlockScreen extends AbstractContainerScreen<TradingBlockMenu> {
     private static final ResourceLocation TEXTURE =
-            new ResourceLocation(Tradingblock.MODID, "textures/gui/example_gui.png");
+            new ResourceLocation(TradingBlockMod.MODID, "textures/gui/example_gui.png");
 
     public TradingBlockScreen(TradingBlockMenu menu,
                          Inventory inventory,

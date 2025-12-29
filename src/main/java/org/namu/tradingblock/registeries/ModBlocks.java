@@ -5,14 +5,14 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
-import org.namu.tradingblock.Tradingblock;
+import org.namu.tradingblock.TradingBlockMod;
 import org.namu.tradingblock.block.TradingBlock;
 
 public class ModBlocks {
     private ModBlocks() {}
 
     public static final DeferredRegister<Block> BLOCKS =
-            DeferredRegister.create(ForgeRegistries.BLOCKS, Tradingblock.MODID);
+            DeferredRegister.create(ForgeRegistries.BLOCKS, TradingBlockMod.MODID);
 
     public static final RegistryObject<Block> TRADING_BLOCK =
             BLOCKS.register("trading_block", TradingBlock::new);
