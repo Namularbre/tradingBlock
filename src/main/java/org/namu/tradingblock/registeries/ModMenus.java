@@ -18,13 +18,18 @@ public class ModMenus {
             DeferredRegister.create(ForgeRegistries.MENU_TYPES, TradingBlockMod.MODID);
 
     public static final RegistryObject<MenuType<TradingBlockMenu>> TRADING_BLOCK_MENU =
-            MENUS.register("example_menu",
+            MENUS.register("trading_block_menu",
                     () -> IForgeMenuType.create(
                             (windowId, inv, data) -> {
                                 BlockPos pos = data.readBlockPos();
                                 Level level = inv.player.level();
                                 BlockEntity be = level.getBlockEntity(pos);
-                                return new TradingBlockMenu(windowId, inv, (TradingBlockEntity) be);
+
+                                if (be instanceof TradingBlockEntity tradingBE) {
+                                    return new TradingBlockMenu(windowId, inv, tradingBE);
+                                }
+
+                                return null;
                             }
                     ));
 

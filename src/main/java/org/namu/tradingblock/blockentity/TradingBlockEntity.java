@@ -11,8 +11,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import org.namu.tradingblock.menu.TradingBlockMenu;
 import org.namu.tradingblock.registeries.ModBlockEntities;
 
-import javax.annotation.Nullable;
-
 public class TradingBlockEntity extends BlockEntity implements MenuProvider {
 
     public TradingBlockEntity(BlockPos pos, BlockState state) {
@@ -21,14 +19,12 @@ public class TradingBlockEntity extends BlockEntity implements MenuProvider {
 
     @Override
     public Component getDisplayName() {
-        return Component.translatable("screen.tradingblock.menu");
+        return Component.translatable("container.tradingblock.trading_block");
     }
 
-    @Nullable
     @Override
-    public AbstractContainerMenu createMenu(int id,
-                                            Inventory inventory,
-                                            Player player) {
+    public AbstractContainerMenu createMenu(int id, Inventory inventory, Player player) {
         return new TradingBlockMenu(id, inventory, this);
     }
 }
+

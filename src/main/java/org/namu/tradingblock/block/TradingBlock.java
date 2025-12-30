@@ -1,6 +1,7 @@
 package org.namu.tradingblock.block;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -12,6 +13,7 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
+import net.minecraftforge.network.NetworkHooks;
 import org.namu.tradingblock.blockentity.TradingBlockEntity;
 
 import javax.annotation.Nullable;
@@ -34,8 +36,8 @@ public class TradingBlock extends Block implements EntityBlock {
         if (!level.isClientSide) {
             BlockEntity blockEntity = level.getBlockEntity(blockPos);
 
-            if (blockEntity instanceof TradingBlockEntity exampleBE)
-                player.openMenu(exampleBE);
+            if (blockEntity instanceof TradingBlockEntity tradingBE)
+                NetworkHooks.openScreen((ServerPlayer) player, tradingBE, blockPos);
         }
 
         return InteractionResult.sidedSuccess(level.isClientSide);

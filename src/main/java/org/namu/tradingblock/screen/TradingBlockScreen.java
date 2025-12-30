@@ -10,7 +10,7 @@ import org.namu.tradingblock.menu.TradingBlockMenu;
 
 public class TradingBlockScreen extends AbstractContainerScreen<TradingBlockMenu> {
     private static final ResourceLocation TEXTURE =
-            new ResourceLocation(TradingBlockMod.MODID, "textures/gui/example_gui.png");
+            new ResourceLocation(TradingBlockMod.MODID, "textures/gui/trading_block.png");
 
     public TradingBlockScreen(TradingBlockMenu menu,
                          Inventory inventory,
