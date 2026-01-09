@@ -5,7 +5,6 @@ import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import org.namu.tradingblock.Config;
 import org.namu.tradingblock.registeries.*;
 
 @Mod(TradingBlockMod.MODID)

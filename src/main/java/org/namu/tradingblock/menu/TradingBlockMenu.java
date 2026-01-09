@@ -3,6 +3,7 @@ package org.namu.tradingblock.menu;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import org.namu.tradingblock.blockentity.TradingBlockEntity;
@@ -43,11 +44,15 @@ public class TradingBlockMenu extends AbstractContainerMenu {
 
     @Override
     public ItemStack quickMoveStack(Player p_38941_, int p_38942_) {
-        return null;
+        return ItemStack.EMPTY;
     }
 
     @Override
     public boolean stillValid(Player player) {
-        return true;
+        return stillValid(
+                ContainerLevelAccess.create(blockEntity.getLevel(), blockEntity.getBlockPos()),
+                player,
+                blockEntity.getBlockState().getBlock()
+        );
     }
 }
